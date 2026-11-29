@@ -1,5 +1,5 @@
 {
-    "version":  "0.2.365",
-    "url":  "https://github.com/Albrim98/Reelm-releases/releases/download/v0.2.78/Reelm_0.2.78_androidtv.apk",
-    "notes":  "Watch Together: guests now follow the host into the next episode, the chat can be minimized, and the host can let guests pause and play."
+    "version": "0.2.366",
+    "url": "https://github.com/Albrim98/Reelm-releases/releases/download/v0.2.78/Reelm_0.2.78_androidtv.apk",
+    "notes": "The player now remembers the subtitle and audio language you pick for each show, anime or movie."
 }
